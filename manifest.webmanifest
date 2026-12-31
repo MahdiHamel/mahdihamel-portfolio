@@ -1,0 +1,15 @@
+{
+  "name": "Mahdi Hamel — Personal Portfolio",
+  "short_name": "Mahdi Hamel",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090f1d",
+  "theme_color": "#090f1d",
+  "icons": [
+    {
+      "src": "assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090f1d">
+  <meta name="description" content="Mahdi Hamel — Software Engineer, Full-Stack Developer and Software Analyst. Building solutions and solving complex challenges.">
+  <meta property="og:title" content="Mahdi Hamel | Software Engineer">
+  <meta property="og:description" content="Building Solutions. Solving Challenges. Creating Impact.">
+  <meta property="og:type" content="website">
+  <title>Mahdi Hamel | مهندس نرم‌افزار</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/skills.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Mahdi Hamel home"><span class="brand-mark">MH</span><span>MAHDI<span class="brand-dot">.</span>HAMEL</span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#about" data-i18n="nav.about">درباره من</a>
+      <a href="#expertise" data-i18n="nav.expertise">تخصص‌ها</a>
+      <a href="#experience" data-i18n="nav.experience">تجربه</a>
+      <a href="#projects" data-i18n="nav.projects">پروژه‌ها</a>
+      <a href="#contact" data-i18n="nav.contact">ارتباط</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="langToggle" type="button" aria-label="Change language">EN</button>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle theme"><span id="themeIcon">☼</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span><span data-i18n="hero.eyebrow">مهندس نرم‌افزار | تحلیلگر نرم‌افزار</span></div>
+        <p class="hero-kicker" data-i18n="hero.greetingPrefix">سلام، من</p>
+        <h1 id="heroName" class="hero-name" data-i18n="hero.displayName">مهدی حامل</h1>
+        <p class="hero-greeting-suffix" data-i18n="hero.greetingSuffix">هستم!</p>
+        <div class="role-line"><strong id="roleText">Software Engineer</strong><i class="typing-cursor"></i></div>
+        <p class="hero-description" data-i18n="hero.description">عاشق ساختن، تحلیل کردن و تبدیل چالش‌های پیچیده به راهکارهای نرم‌افزاری قابل اتکا هستم.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects" data-i18n="hero.projectsCta">مشاهده پروژه‌ها <span>↗</span></a>
+          <a class="button button-ghost" href="#contact" data-i18n="hero.contactCta">ارتباط با من</a>
+        </div>
+        <div class="hero-meta">
+          <span><b>04+</b><small data-i18n="hero.years">سال تجربه</small></span>
+          <span><b>Urmi̇a</b><small data-i18n="hero.location">ایران</small></span>
+          <span><b>3</b><small data-i18n="hero.languages">زبان</small></span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-grid"></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+      <div class="portrait-placeholder">
+    <img
+        src="assets/images/profile.webp"
+        alt="Mahdi Hamel - Software Engineer"
+        class="profile-photo"
+    >
+</div>
+        <div class="floating-chip chip-top"><span class="chip-icon">⌘</span><span>Full-Stack<br><b>Development</b></span></div>
+        <div class="floating-chip chip-bottom"><span class="chip-icon">▣</span><span>DevOps &<br><b>Infrastructure</b></span></div>
+        <div class="visual-caption"><span class="caption-line"></span> BUILD · DEPLOY · IMPROVE</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span><small data-i18n="hero.scroll">بیشتر ببینید</small></a>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-heading reveal"><p class="section-index">01 / ABOUT</p><h2 data-i18n="about.title">ساختن، برای من فقط کدنویسی نیست.</h2><p data-i18n="about.lead">از شناخت مسئله تا طراحی راهکار، توسعه و رساندن محصول به مرحله اجرا.</p></div>
+      <div class="about-grid">
+        <article class="about-card glass-card reveal">
+          <span class="card-symbol">✳</span>
+          <h3 data-i18n="about.cardTitle">نگاه من به مهندسی</h3>
+          <p data-i18n="about.body">حدود چهار سال است در مسیر توسعه نرم‌افزار فعالیت می‌کنم. علاقه عمیق من به ساختن و حل مسئله باعث شده در کنار توسعه بک‌اند، تحلیل نرم‌افزار، توسعه فول‌استک و زیرساخت نیز تجربه کسب کنم. هم به‌صورت مستقل کار می‌کنم، هم در تیم‌ها مشارکت دارم و هم تجربه مالکیت و توسعه محصول نرم‌افزاری را دارم.</p>
+          <div class="about-tags"><span>Problem Solving</span><span>Product Thinking</span><span>Engineering</span></div>
+        </article>
+        <div class="principles reveal">
+          <div class="principle"><span>01</span><div><h3 data-i18n="about.p1t">درک مسئله</h3><p data-i18n="about.p1d">قبل از انتخاب ابزار، مسئله را درست تعریف می‌کنم.</p></div></div>
+          <div class="principle"><span>02</span><div><h3 data-i18n="about.p2t">ساخت راهکار</h3><p data-i18n="about.p2d">راهکارهایی قابل توسعه، کاربردی و قابل نگهداری می‌سازم.</p></div></div>
+          <div class="principle"><span>03</span><div><h3 data-i18n="about.p3t">تحویل و بهبود</h3><p data-i18n="about.p3d">استقرار، پایش و بهبود را بخشی از مهندسی محصول می‌دانم.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap expertise-section" id="expertise">
+      <div class="section-heading reveal"><p class="section-index">02 / EXPERTISE</p><h2 data-i18n="expertise.title">از ایده تا زیرساخت</h2><p data-i18n="expertise.lead">ترکیبی از مهندسی نرم‌افزار، تحلیل سیستم و عملیات فنی.</p></div>
+      <!-- نمودارها: سطح‌ها بر اساس میانگین ارزیابی‌های اعلام‌شده محاسبه شده‌اند؛ درصدها تقریبی‌اند. -->
+      <div class="proficiency-grid">
+        <article class="proficiency-card reveal"><div class="proficiency-top"><h3>Backend</h3><strong data-i18n="levels.professional">حرفه‌ای</strong></div><div class="proficiency-track"><span style="--level:80%"></span></div><small data-i18n="skills.backend">طراحی و توسعه سرویس‌ها، APIها و منطق سمت سرور.</small></article>
+        <article class="proficiency-card reveal"><div class="proficiency-top"><h3>Frontend</h3><strong data-i18n="levels.intermediate">متوسط</strong></div><div class="proficiency-track"><span style="--level:63%"></span></div><small data-i18n="skills.frontend">ساخت تجربه‌های وب واکنش‌گرا و رابط‌های کاربری.</small></article>
+        <article class="proficiency-card reveal"><div class="proficiency-top"><h3>Mobile</h3><strong data-i18n="levels.notSpecified">در حال تکمیل</strong></div><div class="proficiency-track"><span style="--level:35%"></span></div><small>.NET MAUI</small></article>
+        <article class="proficiency-card reveal"><div class="proficiency-top"><h3>Database</h3><strong data-i18n="levels.professional">حرفه‌ای</strong></div><div class="proficiency-track"><span style="--level:80%"></span></div><small data-i18n="skills.database">مدل‌سازی داده، ذخیره‌سازی و کار با پایگاه داده.</small></article>
+        <article class="proficiency-card reveal"><div class="proficiency-top"><h3>DevOps</h3><strong data-i18n="levels.professional">حرفه‌ای</strong></div><div class="proficiency-track"><span style="--level:69%"></span></div><small data-i18n="skills.devops">کانتینرسازی، مدیریت سرور و زیرساخت استقرار.</small></article>
+        <article class="proficiency-card reveal"><div class="proficiency-top"><h3>Architecture & Engineering</h3><strong data-i18n="levels.intermediate">متوسط</strong></div><div class="proficiency-track"><span style="--level:63%"></span></div><small data-i18n="skills.architecture">طراحی ساختار نرم‌افزار و تصمیم‌گیری‌های فنی.</small></article>
+      </div>
+      <!-- Detailed Technical Skills -->
+<section class="technology-stack reveal">
+
+    <div class="stack-heading">
+        <p class="section-index">03 / TECHNOLOGIES</p>
+        <h2 data-i18n="stack.title">تسلط به تکنولوژی‌ها</h2>
+        <p data-i18n="stack.subtitle">
+            تکنولوژی‌ها و فریم‌ورک‌هایی که با آن‌ها کار می‌کنم
+        </p>
+    </div>
+
+    <div id="skillsDashboard" class="skills-dashboard"></div>
+
+</section>
+      <div class="tools-strip reveal"><span data-i18n="expertise.tools">ابزارهای روزمره</span><div>Git</div><div>GitHub</div><div>JetBrains Rider</div><div>VS Code</div><div>Visual Studio</div><div>Portainer</div></div>
+    </section>
+
+    <section class="section-wrap experience-section" id="experience">
+      <div class="section-heading reveal"><p class="section-index">03 / EXPERIENCE</p><h2 data-i18n="experience.title">مسیر حرفه‌ای</h2><p data-i18n="experience.lead">تجربه در توسعه، تحلیل، پشتیبانی و ارتباط با بازار.</p></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">۱۴۰۵ — اکنون <small>2026 — Present</small></div><div class="timeline-content"><div class="timeline-top"><h3 data-i18n="experience.saman">شرکت سامان</h3><span class="current-badge" data-i18n="experience.current">اکنون</span></div><p>Full-Stack Developer</p><p>Senior Support Specialist & Software Analyst</p></div></article>
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">۱۴۰۳ — ۱۴۰۵ <small>2024 — 2026</small></div><div class="timeline-content"><h3 data-i18n="experience.sharp">شرکت شارپ آی‌تی</h3><p>Backend Developer</p></div></article>
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">۱۴۰۳ — ۱۴۰۵ <small>2024 — 2026</small></div><div class="timeline-content"><h3 data-i18n="experience.iken">گروه فنی و مهندسی آی‌کن</h3><p>Sales & Marketing Specialist</p></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap projects-section" id="projects">
+      <div class="section-heading reveal"><p class="section-index">04 / SELECTED WORK</p><h2 data-i18n="projects.title">چیزهایی که ساخته‌ام</h2><p data-i18n="projects.lead">این بخش برای معرفی محصولات و پروژه‌های شاخص آماده شده است.</p></div>
+      <div class="project-grid">
+        <!-- PROJECT 01: تصویر assets/images/project-01.webp | متن فارسی و انگلیسی در js/i18n.js | عنوان، توضیح کوتاه، نقش شما، فناوری‌ها و لینک دمو/GitHub را تکمیل کنید. -->
+        <article class="project-card reveal">
+
+    <div class="project-image project-image-one">
+        <span data-i18n="projects.orvantaTag">
+            مدیریت جامع مجموعه‌های ورزشی اوروانتا
+        </span>
+        
+    </div>
+
+    <div class="project-info">
+
+        <span class="project-status" data-i18n="projects.orvantaStatus">
+            جدیدترین پروژه
+        </span>
+
+        <h3 data-i18n="projects.orvantaTitle">
+            اوروانتا
+        </h3>
+
+        <p data-i18n="projects.orvantaDesc">
+            پلتفرم جامع مدیریت مجموعه‌های ورزشی
+        </p>
+
+        <div class="project-tech">
+            <span>.NET</span>
+            <span>PostgreSQL</span>
+            <span>Docker</span>
+        </div>
+
+        <a class="project-link"
+           href="https://orvantamanagment.ir"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-i18n="projects.details">
+            جزئیات پروژه ↗
+        </a>
+
+    </div>
+</article>
+        <!-- PROJECT 02: تصویر assets/images/project-02.webp | عنوان و توضیحات دو زبانه، نقش، فناوری‌ها و لینک‌ها را مانند پروژه اول اضافه کنید. -->
+   <article class="project-card reveal">
+
+    <div class="project-image project-image-two">
+        <span data-i18n="projects.p2Tag">
+            مدیریت دیپلوی برنامه
+        </span>
+       
+    </div>
+
+    <div class="project-info">
+
+        <span class="project-status" data-i18n="projects.p2Status">
+            پروژه شخصی جهت استقرار آسان
+        </span>
+
+        <h3 data-i18n="projects.p2Title">
+            مدیریت استقرار Docker
+        </h3>
+
+        <p data-i18n="projects.p2Desc">
+            استقرار پروژه‌های داکرایز شده، مدیریت و ورژن‌بندی استقرارها و بررسی لاگ‌های کانتینر جهت خطایابی
+        </p>
+
+        <div class="project-tech">
+            <span>Docker</span>
+            <span>DevOps</span>
+            <span>Terminal</span>
+        </div>
+
+        <a class="project-link"
+           href="#"
+           data-placeholder-link
+           data-i18n="projects.details">
+            جزئیات پروژه ↗
+        </a>
+
+    </div>
+</article>
+        <!-- PROJECT 03: تصویر assets/images/project-03.webp | همین کارت را برای پروژه‌های بیشتر کپی کنید. -->
+        <article class="project-card reveal">
+
+    <div class="project-image project-image-three">
+
+        <img
+            src="assets/images/project-03.webp"
+            alt="تصویر اپلیکیشن مدیریت فروشگاه"
+            class="project-screenshot"
+        >
+
+     
+
+        
+
+    </div>
+
+    <div class="project-info">
+
+        <span class="project-status" data-i18n="projects.p3Status">
+            مدیریت فروشگاه‌های آنلاین
+        </span>
+
+        <h3 data-i18n="projects.p3Title">
+            مدیریت فروشگاه تو جیبتونه
+        </h3>
+
+        <p data-i18n="projects.p3Desc">
+            مدیریت مشتریان، کالا و انبار، حسابداری فروش و صدور فاکتور و سایر امکانات مدیریت فروشگاه در پلتفرم اندروید.
+        </p>
+
+        <div class="project-tech">
+            <span>.NET MAUI</span>
+            <span>Android</span>
+            <span>Cross-Platform</span>
+        </div>
+
+        <a class="project-link"
+           href="#"
+           data-placeholder-link
+           data-i18n="projects.details">
+            جزئیات پروژه ↗
+        </a>
+
+    </div>
+</article>
+      </div>
+      <p class="private-note" data-i18n="projects.private">پروژه‌های خصوصی و تجاری نیز در صورت نیاز قابل معرفی هستند.</p>
+    </section>
+
+    <section class="section-wrap philosophy-section" id="philosophy">
+      <div class="philosophy-box reveal"><span class="quote-mark">“</span><p data-i18n="philosophy.quote">بهترین راهکار، فقط راهکاری نیست که کار کند؛ راهکاری است که مسئله درست را حل کند، قابل اتکا باشد و بتواند همراه نیازها رشد کند.</p><span class="philosophy-label">MY PHILOSOPHY / ENGINEERING MINDSET</span></div>
+    </section>
+
+    <section class="section-wrap more-section">
+      <div class="more-card reveal"><div><p class="section-index">05 / BEYOND CODE</p><h2 data-i18n="more.title">فراتر از کدنویسی</h2><p data-i18n="more.body">طراحی محصول، تحلیل سیستم، مدیریت زیرساخت، ارتباط با مشتری، تحلیل داده، حل مسئله و تصمیم‌گیری فنی بخشی از تجربه حرفه‌ای من هستند.</p></div><div class="more-pills"><span>Product Design</span><span>System Analysis</span><span>Infrastructure</span><span>Customer Relations</span><span>Data Analysis</span><span>Problem Solving</span><span>Technical Decisions</span></div></div>
+      <div class="language-card reveal"><div><p class="section-index">LANGUAGES</p><h3 data-i18n="languages.title">زبان‌ها</h3></div><div class="language-list"><span><b data-i18n="languages.turkish">ترکی</b><small data-i18n="languages.native">زبان مادری</small></span><span><b data-i18n="languages.persian">فارسی</b><small data-i18n="languages.professional">حرفه‌ای</small></span><span><b>English</b><small>Professional</small></span></div></div>
+    </section>
+
+    <section class="section-wrap contact-section" id="contact">
+      <div class="contact-panel reveal"><div><p class="section-index">06 / LET'S CONNECT</p><h2 data-i18n="contact.title">برای ساختن چیزهای ارزشمند آماده‌ام.</h2><p data-i18n="contact.body">برای همکاری پاره‌وقت، پروژه‌های فریلنسری، همکاری فنی و فرصت‌های بین‌المللی خوشحال می‌شوم در ارتباط باشیم.</p><div class="contact-actions"><a class="button button-primary" href="mailto:mahdihamel1998@gmail.com" data-i18n="contact.email">ارتباط ایمیلی <span>↗</span></a><a class="button button-ghost" href="assets/resume/mahdi-hamel-cv.pdf" download data-i18n="contact.resume">دانلود رزومه PDF ↓</a></div></div><div class="contact-links"><a href="https://github.com/MahdiHamel">GitHub <span>↗</span></a><a href="https://linkedin.com/in/mahdihamel" >LinkedIn <span>↗</span></a><a href="https://t.me/Mahdihamel98" >Telegram <span>↗</span></a><a href="#" >Instagram <span>↗</span></a><a href="mailto:mahdihamel1998@gmail.com">Email <span>↗</span></a><p data-i18n="contact.location">ارومیه، ایران</p></div></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">MH</span><span>MAHDI<span class="brand-dot">.</span>HAMEL</span></a><p>© <span id="year"></span> Mahdi Hamel. <span data-i18n="footer.rights">تمام حقوق محفوظ است.</span></p><a href="#home" class="back-top" aria-label="Back to top">↑</a></footer>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
